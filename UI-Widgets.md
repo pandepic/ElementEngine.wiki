@@ -8,6 +8,7 @@
         * Any integer will be a px position
         * center, top, bottom to anchor the widget on a given axis
 * Offset: If you're using an anchored position for a widget, you can use this to offset from that position
+    * Example: `<Offset X="5", Y="0" />`
 
 # Layout Groups
 
