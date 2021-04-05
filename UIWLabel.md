@@ -9,4 +9,11 @@ Please [click here](https://github.com/pandepic/ElementEngine/wiki/UI-Widgets) t
 * **Color**: A hex based color value in the format #RRGGBB or #RRGGBBAA
 * **Text**: The label text
 
-## Example
+# Examples
+`<Label Name="lblHostGameTitle">`
+	`<Text>Host Game</Text>`
+	`<Position X="center" Y="18" />`
+	`<Color>#FFFFFF</Color>`
+	`<FontName>LatoBlack.ttf</FontName>`
+	`<FontSize>32</FontSize>`
+`</Label>`
