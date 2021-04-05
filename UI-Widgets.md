@@ -1,6 +1,5 @@
 # Common Attributes
 * Name: Used to reference the widget in code
-* 
 
 # Common Elements
 * Position: The widget's relative position to it's parent
@@ -8,6 +7,7 @@
     * Valid values are:
         * Any integer will be a px position
         * center, top, bottom to anchor the widget on a given axis
+* Offset: If you're using an anchored position for a widget, you can use this to offset from that position
 
 # Layout Groups
 
