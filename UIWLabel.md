@@ -10,10 +10,12 @@ Please [click here](https://github.com/pandepic/ElementEngine/wiki/UI-Widgets) t
 * **Text**: The label text
 
 # Examples
-`	<Label Name="lblHostGameTitle">
-		<Text>Host Game</Text>
-		<Position X="center" Y="18" />
-		<Color>#FFFFFF</Color>
-		<FontName>LatoBlack.ttf</FontName>
-		<FontSize>32</FontSize>
-	</Label>`
+```
+<Label Name="lblHostGameTitle">
+	<Text>Host Game</Text>
+	<Position X="center" Y="18" />
+	<Color>#FFFFFF</Color>
+	<FontName>LatoBlack.ttf</FontName>
+	<FontSize>32</FontSize>
+</Label>
+```
