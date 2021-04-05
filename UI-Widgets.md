@@ -6,8 +6,8 @@
 * Position: The widget's relative position to it's parent
     * Example: `<Position X="center" Y="18" />`
     * Valid values are:
-    * Any integer will be a px position
-    * center, top, bottom to anchor the widget on a given axis
+        * Any integer will be a px position
+        * center, top, bottom to anchor the widget on a given axis
 
 # Layout Groups
 
