@@ -19,6 +19,6 @@
 * UIWHProgressBar
 * UIWHScrollBar
 * UIWImageBox
-* UIWLabel
+* [UIWLabel](https://github.com/pandepic/ElementEngine/wiki/UIWLabel)
 * UIWTextArea (not implemented)
 * UIWTextBox
